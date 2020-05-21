@@ -1,7 +1,7 @@
 ## 프로젝트
 선정 프로젝트 url: https://github.com/kitao/pyxel/
 
-정적 페이지: https://20-1-skku-oss.github.io/2020-1-OSS-1/
+2020-1-OSS 1조 정적 페이지: https://20-1-skku-oss.github.io/2020-1-OSS-1/
 
 사용한 언어: python
 
